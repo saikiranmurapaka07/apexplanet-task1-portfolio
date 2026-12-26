@@ -4,7 +4,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
 }
 
 html {
@@ -12,29 +11,33 @@ html {
 }
 
 body {
-    background-color: #f4f6f9;
-    color: #222;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #333;
     line-height: 1.6;
 }
 
 /* Header */
 header {
-    background-color: #172554;
+    background: #172554;
     color: white;
-    padding: 20px 8%;
+    padding: 18px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
+    gap: 15px;
 }
 
-header h1 {
-    font-size: 26px;
+.logo {
+    font-size: 24px;
+    font-weight: bold;
 }
 
 nav {
     display: flex;
-    gap: 25px;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 nav a {
@@ -44,73 +47,142 @@ nav a {
 }
 
 nav a:hover {
-    color: #38bdf8;
+    color: #93c5fd;
 }
 
 /* Sections */
 section {
     padding: 70px 10%;
+    text-align: center;
+    scroll-margin-top: 20px;
 }
 
 section h2 {
-    color: #172554;
-    margin-bottom: 20px;
     font-size: 30px;
+    margin-bottom: 20px;
+    color: #172554;
+}
+
+section p {
+    max-width: 750px;
+    margin: 10px auto;
 }
 
 /* Home */
-#home {
-    min-height: 400px;
-    background: linear-gradient(120deg, #172554, #2563eb);
-    color: white;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+.home {
+    background: #dbeafe;
+    padding: 110px 10%;
 }
 
-#home h2 {
-    color: white;
-    font-size: 40px;
+.home h1 {
+    font-size: 42px;
+    color: #172554;
 }
 
-#home p {
-    font-size: 19px;
-    margin-bottom: 20px;
+.home h2 {
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #1d4ed8;
 }
 
 /* Skills */
-#skills ul {
+.skills-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
     gap: 15px;
-    list-style: none;
+    margin-top: 25px;
 }
 
-#skills li {
+.skill {
     background: white;
     padding: 20px;
-    text-align: center;
-    border-radius: 10px;
-    box-shadow: 0 3px 10px #00000015;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    font-weight: bold;
+}
+
+.skill:hover {
+    background: #dbeafe;
 }
 
 /* Projects */
-article {
-    background: white;
-    padding: 25px;
-    margin: 15px 0;
-    border-radius: 10px;
-    box-shadow: 0 3px 10px #00000015;
-    transition: transform 0.3s;
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
 }
 
-article:hover {
-    transform: translateY(-5px);
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.project-card h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
 }
 
 /* Contact */
 #contact {
-    background: #e2e8f0;
+    background: #dbeafe;
+}
+
+#contactForm {
+    max-width: 500px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+#contactForm textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#contactForm button {
+    padding: 14px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#contactForm button:hover {
+    background: #1d4ed8;
+}
+
+#formStatus {
+    font-weight: bold;
+    margin-top: 15px;
 }
 
 /* Footer */
@@ -121,24 +193,27 @@ footer {
     padding: 20px;
 }
 
-/* Responsive design */
-@media (max-width: 768px) {
+/* Mobile responsiveness */
+@media (max-width: 600px) {
     header {
         flex-direction: column;
-        gap: 15px;
+        text-align: center;
     }
 
     nav {
-        flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
+        gap: 12px;
+    }
+
+    .home h1 {
+        font-size: 30px;
+    }
+
+    .home h2 {
+        font-size: 19px;
     }
 
     section {
-        padding: 45px 6%;
-    }
-
-    #home h2 {
-        font-size: 30px;
+        padding: 50px 6%;
     }
 }

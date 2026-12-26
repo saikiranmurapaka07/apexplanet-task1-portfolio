@@ -1,27 +1,41 @@
 
-// Show a welcome message when the page loads
+// Run when the page loads
 window.addEventListener("load", function () {
-    console.log("Welcome to my portfolio!");
+    console.log("Portfolio loaded successfully!");
 });
 
-// Smooth scrolling for navigation links
-document.querySelectorAll('nav a').forEach(function (link) {
-    link.addEventListener("click", function (event) {
-        const target = document.querySelector(this.getAttribute("href"));
-
-        if (target) {
-            event.preventDefault();
-            target.scrollIntoView({
-                behavior: "smooth"
-            });
-        }
-    });
-    
-});
-
-// Display current year in the footer
+// Display current year
 const yearElement = document.getElementById("year");
 
 if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
+}
+
+// Contact form functionality
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+
+    contactForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const status = document.getElementById("formStatus");
+
+        if (name === "") {
+            status.textContent = "Please enter your name.";
+            status.style.color = "red";
+            return;
+        }
+
+        status.textContent =
+            "Thank you, " + name + "! Your message was submitted successfully.";
+
+        status.style.color = "green";
+
+        contactForm.reset();
+
+    });
+
 }

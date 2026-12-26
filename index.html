@@ -1,18 +1,18 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Portfolio</title>
+    <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Navigation -->
     <header>
-        <h1>My Portfolio</h1>
+        <div class="logo">My Portfolio</div>
 
         <nav>
             <a href="#home">Home</a>
@@ -23,59 +23,117 @@
         </nav>
     </header>
 
-    <main>
+    <!-- Home -->
+    <section id="home" class="home">
+        <h1>Hi, I'm Your Name</h1>
+        <h2>Data Science Student | Full Stack Developer</h2>
+        <p>Welcome to my personal portfolio website.</p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </section>
 
-        <section id="home">
-            <h2>Hello, I'm Your Name</h2>
-            <p>I'm a Data Science Student and Web Developer.</p>
-            <button>Download Resume</button>
-        </section>
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Data Science student interested in full-stack
+            development, software engineering and problem-solving.
+            I enjoy building real-world applications.
+        </p>
+    </section>
 
-        <section id="about">
-            <h2>About Me</h2>
-            <p>
-                I am a passionate Data Science student interested
-                in Full Stack Development and Problem Solving.
-            </p>
-        </section>
+    <!-- Skills -->
+    <section id="skills">
+        <h2>My Skills</h2>
 
-        <section id="skills">
-            <h2>My Skills</h2>
-            <ul>
-                <li>Java</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>React</li>
-                <li>Node.js</li>
-                <li>MySQL</li>
-            </ul>
-        </section>
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Java</div>
+            <div class="skill">React</div>
+            <div class="skill">Node.js</div>
+            <div class="skill">Express.js</div>
+            <div class="skill">MongoDB</div>
+            <div class="skill">MySQL</div>
+            <div class="skill">Git & GitHub</div>
+        </div>
+    </section>
 
-        <section id="projects">
-            <h2>My Projects</h2>
+    <!-- Projects -->
+    <section id="projects">
+        <h2>My Projects</h2>
 
-            <article>
+        <div class="project-container">
+
+            <div class="project-card">
                 <h3>Wonderlust</h3>
-                <p>A full-stack accommodation booking website.</p>
-            </article>
+                <p>
+                    An Airbnb-style web application built using
+                    Node.js, Express.js, MongoDB and EJS.
+                </p>
+            </div>
 
-            <article>
+            <div class="project-card">
                 <h3>AI Communication Assistant</h3>
-                <p>An AI-powered communication assistant project.</p>
-            </article>
-        </section>
+                <p>
+                    An accessible communication assistant
+                    designed to help speech-impaired users.
+                </p>
+            </div>
 
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <p>Email: saikiran@gmail.com</p>
-        </section>
+            <div class="project-card">
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A responsive portfolio website created
+                    using HTML, CSS and JavaScript.
+                </p>
+            </div>
 
-    </main>
+        </div>
+    </section>
 
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>Feel free to contact me for opportunities and collaboration.</p>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Your Email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Enter Your Message"
+                required
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <p id="formStatus"></p>
+
+    </section>
+
+    <!-- Footer -->
     <footer>
-        <p>Copyright 2026 My Portfolio</p>
-        <p>&copy; <span id="year"></span> My Portfolio. All rights reserved.</p>
+        <p>
+            &copy; <span id="year"></span> My Portfolio.
+            All Rights Reserved.
+        </p>
     </footer>
 
     <script src="script.js"></script>
